@@ -1,0 +1,24 @@
+class_name,test_position,file_stem,original_probability_true,candidates,figure,grayscale_prediction,predicted_class,count_5_seeds,probability_predicted
+FreshApple,3,FreshApple (22),0.5691394,14.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshBanana,39,FreshBanana (85),0.9930352,17.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshGrape,49,FreshGrape (28),0.99205446,6.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshGuava,58,FreshGuava (61),0.9999962,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshJujube,81,FreshJujube (37),0.9569179,32.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshOrange,110,FreshOrange (17),0.9189256,20.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshPomegranate,158,FreshPomegranate (87),0.9976992,31.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshStrawberry,190,FreshStrawberry (154),0.99685174,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenApple,219,RottenApple (108),0.6164431,13.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenBanana,246,RottenBanana (176),0.99999213,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenGrape,251,RottenGrape (2),0.0028728503,3.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenGuava,285,RottenGuava (168),0.98303235,27.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenJujube,322,RottenJujube (171),0.99694914,35.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenOrange,328,RottenOrange (7),0.8032251,27.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenPomegranate,385,RottenPomegranate (141),0.9454783,32.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+RottenStrawberry,407,RottenStrawberry (177),0.9656104,13.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
+FreshGuava,58,FreshGuava (61),,13.0,gradcam_color_dependence,RottenOrange,,,
+RottenGuava,271,RottenGuava (95),,14.0,gradcam_color_dependence,FreshStrawberry,,,
+FreshOrange,126,FreshOrange (110),,10.0,gradcam_color_dependence,FreshApple,,,
+RottenApple,206,RottenApple (50),,,gradcam_confusions,,RottenPomegranate,38.0,0.90309596
+RottenApple,218,RottenApple (101),,,gradcam_confusions,,RottenOrange,18.0,0.62005603
+RottenGuava,268,RottenGuava (84),,,gradcam_confusions,,RottenApple,16.0,0.4431509
+RottenPomegranate,392,RottenPomegranate (176),,,gradcam_confusions,,RottenApple,14.0,0.6121492

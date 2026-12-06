@@ -1,0 +1,2 @@
+image_dim,seed,parameters,training_seconds,median_epoch_seconds,final_train_accuracy,final_val_accuracy,mean_val_accuracy_last5,macro_f1,weighted_f1,train_count,val_count
+256,4,17170000,407.3499732017517,20.33205497264862,0.8052830100059509,0.8795180916786194,0.8548192858695984,0.9030193454916655,0.8802968507020245,1325,332

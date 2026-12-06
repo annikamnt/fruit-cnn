@@ -1,0 +1,2 @@
+variant,seed,training_seconds,final_train_loss,final_train_accuracy,test_accuracy,macro_f1,weighted_f1,train_count,test_count
+Swap,3,177.37353563308716,0.579082727432251,0.7785153985023499,0.8024096385542169,0.7581201319474002,0.7958053455784453,1657,415

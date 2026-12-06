@@ -1,0 +1,2 @@
+variant,seed,training_seconds,final_train_loss,final_train_accuracy,test_accuracy,macro_f1,weighted_f1,train_count,test_count
+Grayscale,0,234.61020159721375,1.138798475265503,0.5648762583732605,0.6337349397590362,0.6200570884639368,0.6250530103578881,1657,415

@@ -1,0 +1,2 @@
+variant,seed,training_seconds,final_train_loss,final_train_accuracy,test_accuracy,macro_f1,weighted_f1,train_count,test_count
+Original,1,180.90903854370117,0.5089845061302185,0.7767049074172974,0.8554216867469879,0.8136830921372109,0.8512340608898153,1657,415

@@ -1,0 +1,17 @@
+,FreshApple,FreshBanana,FreshGrape,FreshGuava,FreshJujube,FreshOrange,FreshPomegranate,FreshStrawberry,RottenApple,RottenBanana,RottenGrape,RottenGuava,RottenJujube,RottenOrange,RottenPomegranate,RottenStrawberry
+FreshApple,117,0,0,0,0,0,0,16,0,0,0,0,0,0,2,0
+FreshBanana,0,75,0,0,0,0,0,5,0,8,0,0,0,0,0,2
+FreshGrape,0,1,20,0,0,0,0,0,0,2,5,0,0,0,0,2
+FreshGuava,3,0,0,30,0,27,12,3,2,0,0,0,0,2,41,0
+FreshJujube,0,0,20,0,33,5,0,1,5,0,1,2,62,3,2,31
+FreshOrange,2,0,0,0,0,95,0,9,9,0,0,1,1,5,38,5
+FreshPomegranate,34,0,0,0,0,0,84,13,0,0,0,0,0,0,24,0
+FreshStrawberry,0,0,0,0,0,0,0,124,0,0,0,0,0,0,4,2
+RottenApple,16,0,0,0,0,3,1,15,47,0,0,11,0,1,40,1
+RottenBanana,0,15,0,0,0,0,0,0,0,108,0,0,0,0,0,2
+RottenGrape,4,0,9,0,0,0,1,0,0,0,0,0,0,0,0,1
+RottenGuava,36,0,0,0,0,3,4,22,23,0,0,50,0,1,46,0
+RottenJujube,5,0,8,0,3,0,0,0,4,0,2,3,94,0,8,53
+RottenOrange,10,0,0,1,0,51,3,20,17,0,0,16,0,32,43,2
+RottenPomegranate,12,0,0,0,0,2,1,16,6,0,0,2,0,0,141,0
+RottenStrawberry,0,1,8,0,0,0,0,6,0,0,0,0,0,0,1,54
