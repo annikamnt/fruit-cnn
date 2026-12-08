@@ -1,0 +1,49 @@
+﻿Fruit,Variant,Fruit accuracy,Mean F1,"Stability, fresh","Stability, rotten"
+Apple,Original,0.66 ± 0.12,0.65 ± 0.08,0.92,0.62
+Apple,Red-Blue Swap,0.56 ± 0.05,0.58 ± 0.04,0.88,0.66
+Apple,Grayscale,0.59 ± 0.06,0.53 ± 0.04,0.37,0.47
+Apple,Red,0.68 ± 0.07,0.56 ± 0.04,0.63,0.45
+Apple,Green,0.67 ± 0.11,0.50 ± 0.04,0.45,0.34
+Apple,Blue,0.61 ± 0.10,0.50 ± 0.08,0.79,0.36
+Banana,Original,0.96 ± 0.01,0.95 ± 0.02,0.75,0.57
+Banana,Red-Blue Swap,0.94 ± 0.03,0.91 ± 0.03,0.68,0.54
+Banana,Grayscale,0.97 ± 0.02,0.96 ± 0.02,0.54,0.58
+Banana,Red,0.90 ± 0.03,0.87 ± 0.04,0.76,0.55
+Banana,Green,0.95 ± 0.02,0.92 ± 0.03,0.73,0.71
+Banana,Blue,0.85 ± 0.06,0.85 ± 0.07,0.74,0.55
+Grape,Original,0.67 ± 0.00,0.40 ± 0.03,0.59,0.33
+Grape,Red-Blue Swap,0.64 ± 0.09,0.42 ± 0.13,0.65,0.4
+Grape,Grayscale,0.69 ± 0.14,0.51 ± 0.14,0.72,0.66
+Grape,Red,0.67 ± 0.08,0.53 ± 0.10,0.58,0.74
+Grape,Green,0.73 ± 0.19,0.61 ± 0.19,0.88,0.78
+Grape,Blue,0.44 ± 0.08,0.22 ± 0.04,0.88,0.63
+Guava,Original,0.86 ± 0.04,0.89 ± 0.02,0.97,0.59
+Guava,Red-Blue Swap,0.82 ± 0.04,0.87 ± 0.02,0.97,0.69
+Guava,Grayscale,0.41 ± 0.05,0.45 ± 0.07,0.87,0.57
+Guava,Red,0.53 ± 0.10,0.65 ± 0.07,0.65,0.65
+Guava,Green,0.39 ± 0.13,0.50 ± 0.14,0.68,0.52
+Guava,Blue,0.26 ± 0.07,0.37 ± 0.09,0.82,0.77
+Jujube,Original,0.89 ± 0.12,0.91 ± 0.06,0.51,0.67
+Jujube,Red-Blue Swap,0.86 ± 0.05,0.88 ± 0.02,0.33,0.63
+Jujube,Grayscale,0.57 ± 0.08,0.62 ± 0.08,0.65,0.6
+Jujube,Red,0.55 ± 0.13,0.61 ± 0.11,0.61,0.61
+Jujube,Green,0.60 ± 0.15,0.68 ± 0.12,0.88,0.77
+Jujube,Blue,0.37 ± 0.16,0.42 ± 0.16,0.7,0.69
+Orange,Original,0.76 ± 0.08,0.79 ± 0.06,0.93,0.92
+Orange,Red-Blue Swap,0.77 ± 0.04,0.78 ± 0.03,0.91,0.9
+Orange,Grayscale,0.39 ± 0.05,0.51 ± 0.06,0.32,0.68
+Orange,Red,0.59 ± 0.04,0.67 ± 0.02,0.47,0.51
+Orange,Green,0.47 ± 0.11,0.50 ± 0.08,0.4,0.73
+Orange,Blue,0.35 ± 0.06,0.40 ± 0.05,0.36,0.7
+Pomegranate,Original,0.88 ± 0.07,0.82 ± 0.05,0.66,0.62
+Pomegranate,Red-Blue Swap,0.89 ± 0.03,0.81 ± 0.04,0.67,0.5
+Pomegranate,Grayscale,0.74 ± 0.07,0.67 ± 0.03,0.61,0.71
+Pomegranate,Red,0.83 ± 0.04,0.74 ± 0.05,0.77,0.74
+Pomegranate,Green,0.70 ± 0.11,0.72 ± 0.06,0.61,0.54
+Pomegranate,Blue,0.67 ± 0.11,0.56 ± 0.04,0.63,0.73
+Strawberry,Original,0.89 ± 0.09,0.90 ± 0.06,0.44,0.37
+Strawberry,Red-Blue Swap,0.93 ± 0.06,0.90 ± 0.04,0.42,0.46
+Strawberry,Grayscale,0.95 ± 0.04,0.71 ± 0.04,0.73,0.27
+Strawberry,Red,0.89 ± 0.09,0.76 ± 0.04,0.66,0.33
+Strawberry,Green,0.95 ± 0.04,0.78 ± 0.07,0.81,0.46
+Strawberry,Blue,0.89 ± 0.05,0.60 ± 0.08,0.75,0.49

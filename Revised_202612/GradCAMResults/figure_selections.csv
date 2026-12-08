@@ -1,24 +1,69 @@
-class_name,test_position,file_stem,original_probability_true,candidates,figure,grayscale_prediction,predicted_class,count_5_seeds,probability_predicted
-FreshApple,3,FreshApple (22),0.5691394,14.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshBanana,39,FreshBanana (85),0.9930352,17.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshGrape,49,FreshGrape (28),0.99205446,6.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshGuava,58,FreshGuava (61),0.9999962,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshJujube,81,FreshJujube (37),0.9569179,32.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshOrange,110,FreshOrange (17),0.9189256,20.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshPomegranate,158,FreshPomegranate (87),0.9976992,31.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshStrawberry,190,FreshStrawberry (154),0.99685174,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenApple,219,RottenApple (108),0.6164431,13.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenBanana,246,RottenBanana (176),0.99999213,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenGrape,251,RottenGrape (2),0.0028728503,3.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenGuava,285,RottenGuava (168),0.98303235,27.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenJujube,322,RottenJujube (171),0.99694914,35.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenOrange,328,RottenOrange (7),0.8032251,27.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenPomegranate,385,RottenPomegranate (141),0.9454783,32.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-RottenStrawberry,407,RottenStrawberry (177),0.9656104,13.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,
-FreshGuava,58,FreshGuava (61),,13.0,gradcam_color_dependence,RottenOrange,,,
-RottenGuava,271,RottenGuava (95),,14.0,gradcam_color_dependence,FreshStrawberry,,,
-FreshOrange,126,FreshOrange (110),,10.0,gradcam_color_dependence,FreshApple,,,
-RottenApple,206,RottenApple (50),,,gradcam_confusions,,RottenPomegranate,38.0,0.90309596
-RottenApple,218,RottenApple (101),,,gradcam_confusions,,RottenOrange,18.0,0.62005603
-RottenGuava,268,RottenGuava (84),,,gradcam_confusions,,RottenApple,16.0,0.4431509
-RottenPomegranate,392,RottenPomegranate (176),,,gradcam_confusions,,RottenApple,14.0,0.6121492
+class_name,test_position,file_stem,original_probability_true,candidates,figure,grayscale_prediction,predicted_class,count_5_seeds,probability_predicted,selected_by,variant,original_recall,variant_recall,variant_confusion_percent,original_confusion_percent,original_correct
+FreshApple,3,FreshApple (22),0.5691394,14.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshBanana,39,FreshBanana (85),0.9930352,17.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshGrape,49,FreshGrape (28),0.99205446,6.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshGuava,58,FreshGuava (61),0.9999962,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshJujube,81,FreshJujube (37),0.9569179,32.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshOrange,110,FreshOrange (17),0.9189256,20.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshPomegranate,158,FreshPomegranate (87),0.9976992,31.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshStrawberry,190,FreshStrawberry (154),0.99685174,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenApple,219,RottenApple (108),0.6164431,13.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenBanana,246,RottenBanana (176),0.99999213,24.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenGrape,251,RottenGrape (2),0.0028728503,3.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenGuava,285,RottenGuava (168),0.98303235,27.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenJujube,322,RottenJujube (171),0.99694914,35.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenOrange,328,RottenOrange (7),0.8032251,27.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenPomegranate,385,RottenPomegranate (141),0.9454783,32.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+RottenStrawberry,407,RottenStrawberry (177),0.9656104,13.0,gradcam_fresh_by_variant / gradcam_rotten_by_variant,,,,,,,,,,,
+FreshGuava,58,FreshGuava (61),,13.0,gradcam_color_dependence,RottenOrange,,,,,,,,,,
+RottenGuava,271,RottenGuava (95),,14.0,gradcam_color_dependence,FreshStrawberry,,,,,,,,,,
+FreshOrange,126,FreshOrange (110),,10.0,gradcam_color_dependence,FreshApple,,,,,,,,,,
+RottenApple,206,RottenApple (50),,,gradcam_confusions,,RottenPomegranate,38.0,0.90309596,,,,,,,
+RottenApple,218,RottenApple (101),,,gradcam_confusions,,RottenOrange,18.0,0.62005603,,,,,,,
+RottenGuava,268,RottenGuava (84),,,gradcam_confusions,,RottenApple,16.0,0.4431509,,,,,,,
+RottenPomegranate,392,RottenPomegranate (176),,,gradcam_confusions,,RottenApple,14.0,0.6121492,,,,,,,
+FreshBanana,39,FreshBanana (85),,,gradcam/banana_by_variant,,,,,,,,,,,
+FreshBanana,37,FreshBanana (80),,,gradcam/banana_by_variant,,,,,,,,,,,
+RottenBanana,246,RottenBanana (176),,,gradcam/banana_by_variant,,,,,,,,,,,
+RottenBanana,249,RottenBanana (192),,,gradcam/banana_by_variant,,,,,,,,,,,
+FreshGrape,49,FreshGrape (28),,,gradcam/grape_by_variant,,,,,,,,,,,
+RottenGrape,250,RottenGrape (1),,,gradcam/grape_by_variant,,,,,,,,,,,
+RottenGrape,251,RottenGrape (2),,,gradcam/grape_by_variant,,,,,,,,,,,
+RottenGrape,252,RottenGrape (199),,,gradcam/grape_by_variant,,,,,,,,,,,
+RottenGrape,250,RottenGrape (1),,,gradcam/rotten_grape_original,,,,,,,,,,,
+RottenGrape,251,RottenGrape (2),,,gradcam/rotten_grape_original,,,,,,,,,,,
+RottenGrape,252,RottenGrape (199),,,gradcam/rotten_grape_original,,,,,,,,,,,
+RottenApple,219,RottenApple (108),,,gradcam/rotten_apple_original,,,,,,,,,,,
+RottenPomegranate,385,RottenPomegranate (141),,,gradcam/rotten_apple_original,,,,,,,,,,,
+RottenApple,206,RottenApple (50),,,gradcam/rotten_apple_original,,,,,,,,,,,
+RottenApple,224,RottenApple (200),,,gradcam/rotten_apple_original,,,,,,,,,,,
+RottenApple,208,RottenApple (62),,,gradcam/rotten_apple_original,,,,,,,,,,,
+FreshApple,20,FreshApple (172),,,gradcam/red_fruit_confusions_original_swap,,FreshPomegranate,,,both models,,,,,,
+FreshApple,7,FreshApple (102),,,gradcam/red_fruit_confusions_original_swap,,RottenPomegranate,,,Original only,,,,,,
+RottenApple,206,RottenApple (50),,,gradcam/red_fruit_confusions_original_swap,,RottenPomegranate,,,both models,,,,,,
+RottenApple,218,RottenApple (101),,,gradcam/red_fruit_confusions_original_swap,,RottenOrange,,,both models,,,,,,
+RottenPomegranate,392,RottenPomegranate (176),,,gradcam/red_fruit_confusions_original_swap,,RottenApple,,,Original only,,,,,,
+RottenOrange,361,RottenOrange (182),,,gradcam/red_fruit_confusions_original_swap,,RottenApple,,,both models,,,,,,
+FreshGuava,69,FreshGuava (125),,,gradcam/grayscale_confusions,,FreshApple,,,,Grayscale,100.0,45.8,17.5,0.0,True
+FreshJujube,102,FreshJujube (173),,,gradcam/grayscale_confusions,,RottenJujube,,,,Grayscale,91.5,53.9,32.1,0.0,True
+FreshOrange,117,FreshOrange (63),,,gradcam/grayscale_confusions,,RottenApple,,,,Grayscale,78.8,38.8,13.9,0.0,False
+FreshPomegranate,150,FreshPomegranate (37),,,gradcam/grayscale_confusions,,RottenPomegranate,,,,Grayscale,91.6,69.0,18.1,0.0,True
+RottenGuava,265,RottenGuava (65),,,gradcam/grayscale_confusions,,FreshStrawberry,,,,Grayscale,76.2,37.3,19.5,0.5,True
+RottenJujube,294,RottenJujube (33),,,gradcam/grayscale_confusions,,RottenStrawberry,,,,Grayscale,86.7,59.4,20.6,2.2,True
+RottenOrange,349,RottenOrange (115),,,gradcam/grayscale_confusions,,RottenGuava,,,,Grayscale,72.8,38.5,16.4,1.5,True
+FreshJujube,102,FreshJujube (173),,,gradcam/red_confusions,,RottenJujube,,,,Red,91.5,47.9,30.9,0.0,True
+RottenGuava,256,RottenGuava (11),,,gradcam/red_confusions,,RottenPomegranate,,,,Red,76.2,33.0,25.4,4.9,True
+RottenJujube,304,RottenJujube (96),,,gradcam/red_confusions,,FreshApple,,,,Red,86.7,62.2,17.8,0.0,True
+FreshGuava,73,FreshGuava (138),,,gradcam/green_confusions,,FreshApple,,,,Green,100.0,63.3,26.7,0.0,True
+FreshOrange,123,FreshOrange (105),,,gradcam/green_confusions,,FreshApple,,,,Green,78.8,50.9,33.3,1.2,True
+FreshPomegranate,150,FreshPomegranate (37),,,gradcam/green_confusions,,RottenPomegranate,,,,Green,91.6,70.3,16.1,0.0,True
+RottenGuava,260,RottenGuava (46),,,gradcam/green_confusions,,RottenApple,,,,Green,76.2,23.8,19.5,8.6,True
+RottenJujube,317,RottenJujube (154),,,gradcam/green_confusions,,FreshOrange,,,,Green,86.7,43.3,20.0,3.3,True
+RottenOrange,330,RottenOrange (23),,,gradcam/green_confusions,,FreshApple,,,,Green,72.8,43.1,22.1,8.7,True
+FreshGuava,53,FreshGuava (15),,,gradcam/blue_confusions,,RottenPomegranate,,,,Blue,100.0,25.0,34.2,0.0,True
+FreshJujube,107,FreshJujube (197),,,gradcam/blue_confusions,,RottenJujube,,,,Blue,91.5,20.0,37.6,0.0,True
+FreshOrange,119,FreshOrange (82),,,gradcam/blue_confusions,,RottenPomegranate,,,,Blue,78.8,57.6,23.0,0.0,True
+FreshPomegranate,146,FreshPomegranate (26),,,gradcam/blue_confusions,,FreshApple,,,,Blue,91.6,54.2,21.9,8.4,True
+RottenGuava,282,RottenGuava (157),,,gradcam/blue_confusions,,RottenPomegranate,,,,Blue,76.2,27.0,24.9,4.9,True
+RottenJujube,302,RottenJujube (76),,,gradcam/blue_confusions,,RottenStrawberry,,,,Blue,86.7,52.2,29.4,2.2,True
+RottenOrange,359,RottenOrange (178),,,gradcam/blue_confusions,,FreshOrange,,,,Blue,72.8,16.4,26.2,3.6,True
