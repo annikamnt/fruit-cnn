@@ -1,49 +1,49 @@
 ﻿Fruit,Variant,Fruit accuracy,Mean F1,"Stability, fresh","Stability, rotten"
-Apple,Original,0.66 ± 0.12,0.65 ± 0.08,0.92,0.62
-Apple,Red-Blue Swap,0.56 ± 0.05,0.58 ± 0.04,0.88,0.66
-Apple,Grayscale,0.59 ± 0.06,0.53 ± 0.04,0.37,0.47
-Apple,Red,0.68 ± 0.07,0.56 ± 0.04,0.63,0.45
-Apple,Green,0.67 ± 0.11,0.50 ± 0.04,0.45,0.34
-Apple,Blue,0.61 ± 0.10,0.50 ± 0.08,0.79,0.36
-Banana,Original,0.96 ± 0.01,0.95 ± 0.02,0.75,0.57
-Banana,Red-Blue Swap,0.94 ± 0.03,0.91 ± 0.03,0.68,0.54
-Banana,Grayscale,0.97 ± 0.02,0.96 ± 0.02,0.54,0.58
-Banana,Red,0.90 ± 0.03,0.87 ± 0.04,0.76,0.55
-Banana,Green,0.95 ± 0.02,0.92 ± 0.03,0.73,0.71
-Banana,Blue,0.85 ± 0.06,0.85 ± 0.07,0.74,0.55
-Grape,Original,0.67 ± 0.00,0.40 ± 0.03,0.59,0.33
-Grape,Red-Blue Swap,0.64 ± 0.09,0.42 ± 0.13,0.65,0.4
-Grape,Grayscale,0.69 ± 0.14,0.51 ± 0.14,0.72,0.66
-Grape,Red,0.67 ± 0.08,0.53 ± 0.10,0.58,0.74
-Grape,Green,0.73 ± 0.19,0.61 ± 0.19,0.88,0.78
-Grape,Blue,0.44 ± 0.08,0.22 ± 0.04,0.88,0.63
-Guava,Original,0.86 ± 0.04,0.89 ± 0.02,0.97,0.59
-Guava,Red-Blue Swap,0.82 ± 0.04,0.87 ± 0.02,0.97,0.69
-Guava,Grayscale,0.41 ± 0.05,0.45 ± 0.07,0.87,0.57
-Guava,Red,0.53 ± 0.10,0.65 ± 0.07,0.65,0.65
-Guava,Green,0.39 ± 0.13,0.50 ± 0.14,0.68,0.52
-Guava,Blue,0.26 ± 0.07,0.37 ± 0.09,0.82,0.77
-Jujube,Original,0.89 ± 0.12,0.91 ± 0.06,0.51,0.67
-Jujube,Red-Blue Swap,0.86 ± 0.05,0.88 ± 0.02,0.33,0.63
-Jujube,Grayscale,0.57 ± 0.08,0.62 ± 0.08,0.65,0.6
-Jujube,Red,0.55 ± 0.13,0.61 ± 0.11,0.61,0.61
-Jujube,Green,0.60 ± 0.15,0.68 ± 0.12,0.88,0.77
-Jujube,Blue,0.37 ± 0.16,0.42 ± 0.16,0.7,0.69
-Orange,Original,0.76 ± 0.08,0.79 ± 0.06,0.93,0.92
-Orange,Red-Blue Swap,0.77 ± 0.04,0.78 ± 0.03,0.91,0.9
-Orange,Grayscale,0.39 ± 0.05,0.51 ± 0.06,0.32,0.68
-Orange,Red,0.59 ± 0.04,0.67 ± 0.02,0.47,0.51
-Orange,Green,0.47 ± 0.11,0.50 ± 0.08,0.4,0.73
-Orange,Blue,0.35 ± 0.06,0.40 ± 0.05,0.36,0.7
-Pomegranate,Original,0.88 ± 0.07,0.82 ± 0.05,0.66,0.62
-Pomegranate,Red-Blue Swap,0.89 ± 0.03,0.81 ± 0.04,0.67,0.5
-Pomegranate,Grayscale,0.74 ± 0.07,0.67 ± 0.03,0.61,0.71
-Pomegranate,Red,0.83 ± 0.04,0.74 ± 0.05,0.77,0.74
-Pomegranate,Green,0.70 ± 0.11,0.72 ± 0.06,0.61,0.54
-Pomegranate,Blue,0.67 ± 0.11,0.56 ± 0.04,0.63,0.73
-Strawberry,Original,0.89 ± 0.09,0.90 ± 0.06,0.44,0.37
-Strawberry,Red-Blue Swap,0.93 ± 0.06,0.90 ± 0.04,0.42,0.46
-Strawberry,Grayscale,0.95 ± 0.04,0.71 ± 0.04,0.73,0.27
-Strawberry,Red,0.89 ± 0.09,0.76 ± 0.04,0.66,0.33
-Strawberry,Green,0.95 ± 0.04,0.78 ± 0.07,0.81,0.46
-Strawberry,Blue,0.89 ± 0.05,0.60 ± 0.08,0.75,0.49
+Apple,Original,66.3 ± 11.9%,65.1 ± 7.7%,0.92,0.62
+Apple,Red-Blue Swap,55.9 ± 4.8%,58.0 ± 4.2%,0.88,0.66
+Apple,Grayscale,58.5 ± 5.6%,53.1 ± 4.0%,0.37,0.47
+Apple,Red,67.8 ± 7.5%,55.9 ± 3.5%,0.63,0.45
+Apple,Green,67.0 ± 11.1%,50.1 ± 4.1%,0.45,0.34
+Apple,Blue,60.7 ± 10.3%,50.0 ± 8.1%,0.79,0.36
+Banana,Original,96.3 ± 1.3%,94.7 ± 2.3%,0.75,0.57
+Banana,Red-Blue Swap,94.0 ± 2.7%,91.3 ± 3.1%,0.68,0.54
+Banana,Grayscale,97.2 ± 1.9%,96.1 ± 2.1%,0.54,0.58
+Banana,Red,89.8 ± 2.7%,87.0 ± 4.5%,0.76,0.55
+Banana,Green,95.3 ± 1.6%,92.3 ± 3.0%,0.73,0.71
+Banana,Blue,85.1 ± 6.3%,85.5 ± 7.4%,0.74,0.55
+Grape,Original,66.7 ± 0.0%,39.7 ± 3.3%,0.59,0.33
+Grape,Red-Blue Swap,64.4 ± 9.3%,42.2 ± 12.6%,0.65,0.4
+Grape,Grayscale,68.9 ± 14.5%,51.2 ± 14.5%,0.72,0.66
+Grape,Red,66.7 ± 7.9%,53.1 ± 9.7%,0.58,0.74
+Grape,Green,73.3 ± 18.6%,60.7 ± 19.1%,0.88,0.78
+Grape,Blue,44.4 ± 7.9%,22.0 ± 4.3%,0.88,0.63
+Guava,Original,85.6 ± 3.6%,89.4 ± 1.6%,0.97,0.59
+Guava,Red-Blue Swap,82.0 ± 4.2%,87.2 ± 1.5%,0.97,0.69
+Guava,Grayscale,40.7 ± 4.8%,44.9 ± 7.2%,0.87,0.57
+Guava,Red,52.8 ± 9.7%,65.3 ± 7.4%,0.65,0.65
+Guava,Green,39.3 ± 12.6%,49.5 ± 13.6%,0.68,0.52
+Guava,Blue,26.2 ± 7.2%,37.3 ± 8.9%,0.82,0.77
+Jujube,Original,89.0 ± 11.8%,90.9 ± 5.9%,0.51,0.67
+Jujube,Red-Blue Swap,86.1 ± 5.0%,88.2 ± 2.4%,0.33,0.63
+Jujube,Grayscale,56.8 ± 8.2%,62.1 ± 8.2%,0.65,0.6
+Jujube,Red,55.4 ± 12.8%,60.8 ± 11.3%,0.61,0.61
+Jujube,Green,59.7 ± 14.8%,68.1 ± 11.6%,0.88,0.77
+Jujube,Blue,36.8 ± 16.3%,42.2 ± 15.5%,0.7,0.69
+Orange,Original,75.6 ± 8.0%,78.6 ± 6.0%,0.93,0.92
+Orange,Red-Blue Swap,76.9 ± 3.8%,78.5 ± 2.5%,0.91,0.9
+Orange,Grayscale,38.6 ± 5.0%,50.8 ± 5.9%,0.32,0.68
+Orange,Red,59.2 ± 3.8%,66.7 ± 2.3%,0.47,0.51
+Orange,Green,46.7 ± 11.1%,50.5 ± 8.2%,0.4,0.73
+Orange,Blue,35.3 ± 6.1%,39.8 ± 4.5%,0.36,0.7
+Pomegranate,Original,87.8 ± 7.4%,82.5 ± 5.2%,0.66,0.62
+Pomegranate,Red-Blue Swap,88.7 ± 3.3%,81.4 ± 3.8%,0.67,0.5
+Pomegranate,Grayscale,74.0 ± 7.2%,67.2 ± 3.4%,0.61,0.71
+Pomegranate,Red,83.0 ± 3.6%,74.3 ± 5.2%,0.77,0.74
+Pomegranate,Green,70.4 ± 11.3%,72.0 ± 6.2%,0.61,0.54
+Pomegranate,Blue,67.2 ± 10.7%,56.2 ± 3.7%,0.63,0.73
+Strawberry,Original,88.5 ± 9.1%,90.2 ± 5.6%,0.44,0.37
+Strawberry,Red-Blue Swap,93.0 ± 6.5%,89.9 ± 3.7%,0.42,0.46
+Strawberry,Grayscale,95.0 ± 3.5%,71.4 ± 4.0%,0.73,0.27
+Strawberry,Red,89.0 ± 8.8%,76.1 ± 4.4%,0.66,0.33
+Strawberry,Green,95.5 ± 4.1%,78.0 ± 7.1%,0.81,0.46
+Strawberry,Blue,89.0 ± 5.5%,59.9 ± 7.7%,0.75,0.49
